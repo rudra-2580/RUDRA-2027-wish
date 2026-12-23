@@ -1,0 +1,30 @@
+*{box-sizing:border-box}body{margin:0;background:#080B1D;color:#F8F5FF;font:300 17px/1.5 Outfit,system-ui,sans-serif;overflow-x:hidden}
+main{min-height:100vh;background:radial-gradient(circle at 50% 0,#512B83,#21143F 40%,#080B1D 80%);text-align:center;padding:12px 12px 70px}
+.sky{position:fixed;inset:0;pointer-events:none}.scene,nav{position:relative;max-width:760px;margin:auto}.scene{animation:in .7s}
+h1,h2{color:#F6CA78;text-shadow:0 0 24px #A855F7;margin:.4em}h1{font-size:clamp(2.6rem,10vw,5rem);line-height:1.1}h2,.sign{font:600 2.3rem Caveat,cursive}
+button,input{font:500 1rem Outfit,sans-serif;color:inherit;background:#ffffff14;border:1px solid #F6CA7877;border-radius:30px;padding:11px 18px;margin:4px;cursor:pointer}
+button:hover:enabled{box-shadow:0 0 18px #A855F7}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #F6CA78}
+.cta{background:#F6CA78;color:#21143F;font-weight:700}.link{display:block;margin:20px auto}
+nav,.row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px}.mute{position:fixed;bottom:10px;right:10px;z-index:3}
+.photo{display:inline-grid;place-items:center;position:relative;width:130px;height:130px;border-radius:50%;border:3px solid #F6CA78;box-shadow:0 0 30px #F6CA78aa;overflow:hidden;font-size:2rem;vertical-align:middle}
+.photo img{position:absolute;width:100%;height:100%;object-fit:cover}.small{width:30px;height:30px;font-size:1rem}
+.note,.step{background:#ffffff12;border-radius:18px;padding:12px 18px}.step{color:#F6CA78}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:30px 16px;margin:30px 0}
+.island{display:flex;flex-direction:column;align-items:center;border-radius:50% 50% 45% 45%/30% 30% 70% 70%;min-height:170px;justify-content:center;background:linear-gradient(#512B83,#21143F);animation:float 5s ease-in-out infinite}.island:nth-child(even){animation-delay:-2.5s}.island i{font-size:2.6rem}
+.glow{animation:glow 1.6s infinite}.seen{background:#A855F766}
+.portal{display:block;margin:auto;width:220px;height:220px;border-radius:50%;border:12px double #F6CA78;background:conic-gradient(#A855F7,#080B1D,#512B83,#A855F7);font-size:2rem;touch-action:none;user-select:none;-webkit-touch-callout:none}.charging{animation:spin 1s linear infinite}
+.galaxy{position:relative;height:330px}.galaxy svg{width:100%;height:100%;fill:none;stroke:#F6CA78;stroke-width:.7}.galaxy button{position:absolute;translate:-50% -50%;margin:0}
+.heart{fill:#A855F755;transform-origin:center;animation:beat 1s infinite}.ball,.monster{font-size:7rem}.shake{animation:shake .15s infinite}
+.pad{width:100%;height:200px;font-size:1.4rem}.gold{background:#F6CA78;color:#080B1D}
+.cards{display:grid;grid-template-columns:repeat(4,70px);justify-content:center}.cards button{height:80px;font-size:1.7rem;border-radius:12px;padding:0}
+.book{display:flex;flex-wrap:wrap;justify-content:center;background:#21143F;border:6px ridge #F6CA78;border-radius:14px;padding:30px 10px;touch-action:none}
+.book span{width:1.5em;font-size:1.3rem;color:transparent;border-bottom:1px solid #A855F7}.book .on{color:#F6CA78}
+progress{width:80%;accent-color:#A855F7}
+.veil{position:fixed;inset:0;background:#000b;display:grid;place-items:center;z-index:4}.veil>div{background:#21143F;border:1px solid #F6CA78;border-radius:20px;padding:24px;max-width:90vw}.veil ul{list-style:none;padding:0}
+.toast{position:fixed;top:14px;left:50%;translate:-50%;background:#F6CA78;color:#080B1D;padding:10px 20px;border-radius:30px;z-index:5;width:max-content;max-width:92vw}
+.finale .scene{animation:in 3s}
+@keyframes in{from{opacity:0;transform:scale(.96)}}@keyframes float{50%{translate:0 -10px}}@keyframes glow{50%{box-shadow:0 0 22px #F6CA78}}@keyframes spin{to{rotate:360deg}}@keyframes beat{50%{transform:scale(1.08)}}@keyframes shake{25%{translate:-6px}75%{translate:6px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.skip{display:block;margin:18px 0 0 auto;padding:4px 12px;font-size:.8rem;background:none;border:1px dashed #A855F7;color:#c9b8e8}
+:where(.tap){position:relative}.tap::after{content:'👆';position:absolute;right:-6px;bottom:-18px;font-size:1.6rem;line-height:1;pointer-events:none;z-index:2;animation:tap 1s ease-in-out infinite}.tap:disabled::after{display:none}
+@keyframes tap{50%{transform:translate(-5px,-8px) scale(.9)}}
