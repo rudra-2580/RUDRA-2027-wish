@@ -1,5 +1,5 @@
 // Edit friends, questions and messages here
-const friends = ['Aarav', 'Diya', 'Kabir', 'Meera']
+const friends = ['You', 'Your Friend', 'Your Brother/Sister', 'Your GF/BF']
 export const quiz = [
  ['Who vanishes from the group chat for three days?', 1, 'Replies arrive by pigeon.'],
  ['Who says "5 minutes away" while still in bed?', 0, 'A true time traveller.'],

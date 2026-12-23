@@ -39,7 +39,7 @@ export default function App() {
     <button className="mute" onClick={() => setS2(!sound)}>{sound ? 'Sound on' : 'Sound off'}</button>
 
     <section key={view} className="scene">
-      {view === 'welcome' && <><h1>Project 2027</h1><h2>The Friendship Quest</h2><Photo /><p><b>RUDRA</b>, creator and your adventure host</p>
+      {view === 'welcome' && <><h1>2027</h1><h2>The Friendship Quest</h2><Photo /><p><b>RUDRA</b>, creator and your adventure host</p>
         <p className="note">I could have simply sent you a Happy New Year message. But you deserve something a little more interesting. So, I built you a whole adventure.</p>
         <p>Six fragments of happiness have disappeared from our universe. One last mission before the next chapter begins.</p>
         <button className="cta" onClick={() => go('name')}>Accept the mission 🚀</button></>}
